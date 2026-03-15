@@ -1,0 +1,21 @@
+symptoms,disease
+fever headache body aches fatigue,flu
+cough sore throat runny nose,common_cold
+severe headache nausea sensitivity to light,migraine
+nausea vomiting diarrhea stomach pain,gastroenteritis
+chest pain shortness of breath,chest_pain
+high blood pressure headache dizziness,hypertension
+frequent urination excessive thirst fatigue,diabetes
+persistent sadness loss of interest fatigue,depression
+excessive worry restlessness difficulty sleeping,anxiety
+joint pain stiffness swelling,arthritis
+back pain muscle spasms,back_pain
+abdominal pain bloating gas,digestive_issues
+skin rash itching redness,skin_condition
+dizziness lightheadedness,dizziness
+insomnia difficulty falling asleep,sleep_disorder
+muscle weakness fatigue,fatigue_syndrome
+vision problems eye pain,eye_problems
+ear pain hearing loss,ear_infection
+tooth pain sensitivity to hot cold,dental_issues
+swollen lymph nodes fever,infection

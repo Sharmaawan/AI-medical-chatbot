@@ -1,0 +1,16 @@
+2026-01-30 11:28:48,647 - ERROR - Failed to initialize database: (sqlite3.OperationalError) near "ON": syntax error
+[SQL: 
+            CREATE TABLE IF NOT EXISTS parents (
+                id VARCHAR(255) PRIMARY KEY,
+                name VARCHAR(255) NOT NULL,
+                email VARCHAR(255) UNIQUE NOT NULL,
+                phone VARCHAR(255),
+                address TEXT,
+                created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+                updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+            )
+        ]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-30 11:28:48,649 - INFO - Loaded existing ML model
+2026-01-30 11:28:48,672 - WARNING -  * Debugger is active!
+2026-01-30 11:28:48,674 - INFO -  * Debugger PIN: 783-112-794
